@@ -11,7 +11,7 @@
 
     <ItemGroup>
       <PackageReference Include="Google.Protobuf" Version="3.21.2" />
-      <PackageReference Include="log4net" Version="2.0.14" />
+      <PackageReference Include="log4net" Version="3.6.0" />
       <PackageReference Include="McMaster.Extensions.CommandLineUtils" Version="4.0.1" />
       <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
       <PackageReference Include="WebSocketSharpFork" Version="1.0.4" />
